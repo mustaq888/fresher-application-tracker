@@ -30,3 +30,11 @@ node --test model.test.mjs
 Import this repository into Vercel as an Other/static project. No build command or dependencies required; the project root contains index.html.
 
 This tool does not automatically submit job applications or verify confirmations. Enter actual evidence from the employer portal or email. Data is private to the browser profile, not encrypted or synced.
+
+## Deployed demonstration
+
+[Vercel demo](https://fresher-application-tracker.vercel.app)
+
+Vercel production build status: READY (checked December 14, 2026). Deployment readiness is not a full functional or database verification.
+
+Automated Node tests: 6 passing on December 14, 2026 (repository test module).
