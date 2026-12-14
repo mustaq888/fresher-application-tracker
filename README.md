@@ -1,4 +1,10 @@
-# FreshTrack — Fresher Application Tracker
+# FreshTrack
+
+Browser-based application tracking portfolio project demonstrating data validation, deduplication and CSV export.
+
+[Developer portfolio](https://github.com/mustaq888) · [Source repository](https://github.com/mustaq888/fresher-application-tracker)
+
+## Project documentation
 
 A responsive, dependency-free job application tracker for graduates and entry-level developers.
 
